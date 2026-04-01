@@ -1,0 +1,20 @@
+{
+  "name": "givora-backend",
+  "version": "1.0.0",
+  "description": "API Givora — ONGs, mensagens WhatsApp e campanhas",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:setup": "node scripts/setupDb.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
